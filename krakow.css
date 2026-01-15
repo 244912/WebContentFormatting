@@ -1,0 +1,36 @@
+
+table {
+    width: 100%;
+    border-collapse: collapse; 
+    font-family: Arial, sans-serif;
+}
+
+
+th {
+    background-color: darkgreen; 
+    color: white;
+    padding: 15px; 
+    border: 1px solid black;
+}
+
+
+td {
+    padding: 10px; 
+    border: 1px solid black; 
+    text-align: left;
+}
+
+
+th:nth-child(1), td:nth-child(1) {
+    width: 25%; 
+}
+th:nth-child(4), td:nth-child(4) {
+    width: 40%; 
+}
+
+
+tr:hover {
+    background-color: #f1f1f1; 
+    color: darkgreen; 
+    cursor: pointer;
+}

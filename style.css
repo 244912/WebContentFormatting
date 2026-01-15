@@ -1,0 +1,9 @@
+/* Prosty arkusz stylów dla nagłówków i akapitów */
+h1 {
+    color: blue;
+    font-size: 28px;
+}
+
+p {
+    color: gray;
+}
